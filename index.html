@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Miguel | Portfolio Animado</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="tailwind-config.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-background-dark text-white font-display overflow-x-hidden transition-colors duration-300">
+    
+    <div class="animated-bg-overlay"></div>
+    
+    <div id="particle-container" class="particle-container"></div>
+
+    <div class="main-wrapper">
+        
+        <nav class="navbar">
+            <div class="nav-container">
+                <header class="nav-header">
+                    <div class="nav-logo reveal-left">
+                        <span class="material-symbols-outlined icon-primary">terminal</span>
+                        <h2 class="logo-text">Miguel</h2>
+                    </div>
+                    <div class="nav-links reveal-right">
+                        <a class="nav-item" href="#about">Sobre</a>
+                        <a class="nav-item" href="#projects">Projetos</a>
+                        <button class="btn-primary">Contato</button>
+                    </div>
+                </header>
+            </div>
+        </nav>
+
+        <main class="content-center">
+            
+            <section id="about" class="hero-section">
+                <div class="hero-container">
+                    <div class="hero-text reveal-left">
+                        <h1 class="hero-title">
+                            Codando <span class="text-primary">ideias</span>, construindo o futuro.
+                        </h1>
+                        <p class="hero-description">
+                            Desenvolvedor Front-End especializado em criar interfaces que unem beleza e performance.
+                        </p>
+                        <a href="#projects" class="btn-large">Ver Projetos</a>
+                    </div>
+                    <div class="profile-avatar reveal-right floating-animation">
+                        <div class="avatar-img" style='background-image: url("https://github.com/2Mrlk.png");'></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="projects-section">
+                <h2 class="section-title reveal-up">Projetos em Destaque</h2>
+                
+                <div class="projects-grid">
+                    <div class="project-card reveal-up">
+                        <div class="project-header">
+                            <i class="devicon-html5-plain-wordmark colored tech-icon"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">Haruy Sushi</h3>
+                            <p class="project-desc">Experiência gastronômica com design moderno e interface intuitiva.</p>
+                            <a href="https://github.com/2Mrlk/haruy-sushi.git" target="_blank" class="project-link">GitHub <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal-up">
+                        <div class="project-header">
+                            <i class="devicon-css3-plain-wordmark colored tech-icon"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">Formula Tintin</h3>
+                            <p class="project-desc">Landing page de alto impacto focada em estilização avançada.</p>
+                            <a href="https://github.com/2Mrlk/formula-tintin.git" target="_blank" class="project-link">GitHub <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal-up">
+                        <div class="project-header">
+                            <i class="devicon-javascript-plain colored tech-icon"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">Cartão de Crédito</h3>
+                            <p class="project-desc">Simulador interativo com lógica de validação em tempo real.</p>
+                            <a href="https://github.com/2Mrlk/Cart-o-de-credito.git" target="_blank" class="project-link">GitHub <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer reveal-up">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="material-symbols-outlined icon-primary">terminal</span>
+                        <span class="logo-text">MiguelDev</span>
+                    </div>
+                    <p class="footer-slogan">Transformando café em código de alta qualidade.</p>
+                </div>
+
+                <div class="footer-social">
+                    <div class="social-icons">
+                        <a href="https://github.com/2Mrlk" target="_blank" class="footer-icon">
+                            <i class="devicon-github-original"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/miguel-soares-machado-a94856394/" target="_blank" class="footer-icon">
+                            <i class="devicon-linkedin-plain"></i>
+                        </a>
+                    </div>
+                    <p class="footer-copy">© 2026 Miguel. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="animations.js"></script>
+    <script src="particles.js"></script> 
+</body>
+</html>
